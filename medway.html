@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MEDWAY | Healthcare Supply-Chain Platform for Ethiopia</title>
+<meta name="claude:search" content="Marketing website for MEDWAY, an Ethiopian digital healthcare supply-chain platform linking pharmacies, pharmaceutical suppliers and ethical financing providers. Sections cover solutions, how it works, partner pages and a contact form. Styled in dark forest green and ochre gold on white, like a premium fintech or healthtech landing page.">
+<meta name="description" content="MEDWAY connects pharmacies, pharmaceutical suppliers and ethical financing providers in Ethiopia through digital procurement, inventory visibility, AI demand forecasting and embedded Murabaha-based financing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#14392b;--green2:#1f5240;--gold:#b8892b;--gold-soft:#f5ecd6;--bg:#fff;--alt:#f6f8f6;--text:#26302b;--muted:#5b6862;--line:#dfe6e2;--card:#fff;--onGreen:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@keyframes shine{to{background-position:200% center}}@keyframes pulse{50%{transform:scale(1.15);opacity:.9}}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.7 "Open Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,"Times New Roman",serif;color:var(--green);line-height:1.2;margin:0 0 .6rem}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:700}h2{font-size:clamp(1.7rem,4vw,2.5rem)}h3{font-size:1.25rem}
+p{margin:0 0 1rem}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+section{padding:4.5rem 0}.alt{background:linear-gradient(180deg,#fff,#fcf8ec 50%,#fff)}
+.eyebrow{color:var(--gold);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:.8rem;display:block}
+.lead{color:var(--muted);font-size:1.08rem;max-width:680px}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--gold);transition:.2s;cursor:pointer;font:600 .95rem "Open Sans",sans-serif}
+.btn.p{background:linear-gradient(110deg,#a97a1f,#e6c067 40%,#f7e1a0 50%,#e6c067 60%,#a97a1f);background-size:200% auto;color:#14210f;box-shadow:0 8px 20px rgba(184,137,43,.35);animation:shine 5s linear infinite}.btn.p:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(184,137,43,.5)}
+.btn.s{background:transparent;color:var(--green);border-color:var(--green)}.btn.s:hover{background:var(--green);color:var(--bg)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--green);color:var(--bg);padding:.6rem 1rem;z-index:50}.skip:focus{left:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);box-shadow:0 4px 24px rgba(20,57,43,.06)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:700 1.45rem "Playfair Display",Georgia,serif;color:var(--green);text-decoration:none;letter-spacing:.08em;display:flex;align-items:center;gap:.5rem}
+.logo i{width:12px;height:12px;background:var(--gold);transform:rotate(45deg);display:inline-block}
+.links{display:none;gap:1.5rem;align-items:center}.links a{text-decoration:none;font-size:.92rem;font-weight:600;color:var(--text)}.links a:hover{color:var(--gold)}
+.menu{background:none;border:1px solid var(--line);border-radius:6px;padding:.45rem .8rem;color:var(--green);font:600 .9rem "Open Sans",sans-serif;cursor:pointer}
+.links.open{display:flex;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:1rem 1.25rem 1.5rem;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.links{display:flex}.menu{display:none}}
+.hero{position:relative;overflow:hidden;padding:4rem 0 5rem;background:#fff}.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);animation:pulse 8s ease-in-out infinite;pointer-events:none}.hero::before{width:420px;height:420px;right:-100px;top:-120px;background:radial-gradient(circle,rgba(217,168,74,.38),transparent 70%)}.hero::after{width:380px;height:380px;left:-120px;bottom:-140px;background:radial-gradient(circle,rgba(31,82,64,.22),transparent 70%)}.hero .wrap{position:relative;z-index:1}
+.hero .wrap{display:grid;gap:3rem;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.1fr .9fr}}
+.hero h1 em{font-style:normal;background:linear-gradient(110deg,#a97a1f,#e6c067,#a97a1f);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--gold);animation:shine 6s linear infinite}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.visual{background:linear-gradient(145deg,#1f5240,#0e2a20);border-radius:20px;padding:1.5rem;color:#fff;border:1px solid rgba(230,192,103,.5);box-shadow:0 30px 60px rgba(20,57,43,.28),0 0 0 8px rgba(230,192,103,.12)}
+.visual svg{width:100%;height:auto;display:block}
+.grid{display:grid;gap:1.25rem;margin-top:2.2rem}
+@media(min-width:700px){.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.6rem;transition:.25s}
+.card{position:relative;overflow:hidden;box-shadow:0 4px 18px rgba(20,57,43,.06)}.card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--green),#e6c067);transform:scaleX(0);transform-origin:left;transition:.35s}.card:hover::before{transform:scaleX(1)}.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(20,57,43,.14);border-color:#e6c067}
+.ico{width:48px;height:48px;border-radius:12px;background:linear-gradient(145deg,#1f5240,#14392b);color:#f0cf7d;display:grid;place-items:center;margin-bottom:1rem;box-shadow:0 6px 14px rgba(20,57,43,.3)}
+.ico svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--muted);margin:0;font-size:.96rem}
+.split{display:grid;gap:2.5rem}@media(min-width:900px){.split{grid-template-columns:1fr 1fr}}
+.mv{border-left:3px solid var(--gold);padding-left:1.1rem;margin-bottom:1.4rem}
+.steps{counter-reset:s;display:grid;gap:1.25rem;margin-top:2.2rem}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.6rem 1.4rem}
+.step{box-shadow:0 4px 18px rgba(20,57,43,.06);border-top:3px solid #e6c067}.step::before{counter-increment:s;content:"0" counter(s);font:700 2.2rem "Playfair Display",Georgia,serif;background:linear-gradient(110deg,#a97a1f,#e6c067);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--gold);display:block;margin-bottom:.4rem}
+.step p{color:var(--muted);font-size:.95rem;margin:0}
+.roles{display:grid;gap:1rem;margin-top:2rem}@media(min-width:700px){.roles{grid-template-columns:repeat(3,1fr)}}
+.role{background:linear-gradient(145deg,#1f5240,#0e2a20);color:#fff;border-radius:14px;padding:1.2rem 1.4rem;box-shadow:0 12px 26px rgba(20,57,43,.22);border:1px solid rgba(230,192,103,.4)}.role b{font-family:"Playfair Display",Georgia,serif;font-size:1.15rem;color:#e7c777;display:block}
+.role span{font-size:.92rem;opacity:.92}
+.partner h3{margin-top:0}.partner ul{padding-left:1.1rem;margin:0 0 1.2rem;color:var(--muted);font-size:.95rem}.partner li{margin-bottom:.4rem}
+.note{background:var(--gold-soft);border-radius:10px;padding:1rem 1.2rem;font-size:.92rem;margin-top:2rem;color:var(--text)}
+form{display:grid;gap:1rem}label{font-weight:600;font-size:.9rem;display:block;margin-bottom:.3rem}
+input,select,textarea{width:100%;padding:.8rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:400 1rem "Open Sans",sans-serif}
+textarea{min-height:130px;resize:vertical}
+#ok{display:none;background:var(--gold-soft);border-left:3px solid var(--gold);padding:1rem;border-radius:8px}
+.cband{background:radial-gradient(circle at 85% 10%,rgba(230,192,103,.35),transparent 45%),linear-gradient(145deg,#1f5240,#0e2a20);color:#fff;border-radius:20px;padding:2.5rem 1.5rem;text-align:center;margin-top:3rem;box-shadow:0 24px 50px rgba(20,57,43,.25)}.cband h2{color:#fff}.cband p{opacity:.9}
+footer{background:linear-gradient(135deg,#14392b,#0e2a20);border-top:3px solid #e6c067;color:#e8efeb;padding:2.5rem 0;font-size:.9rem}footer .logo{color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
+@keyframes fl{50%{transform:translateY(-6px)}}.fl{animation:fl 5s ease-in-out infinite}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#home" aria-label="MEDWAY home"><i></i>MEDWAY</a>
+<button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<div class="links" id="links">
+<a href="#about">About</a><a href="#solutions">Solutions</a><a href="#how">How It Works</a><a href="#partners">For Partners</a>
+<a class="btn p" href="#contact">Contact Us</a></div></nav></div></header>
+
+<main id="main">
+<section class="hero" id="home"><div class="wrap">
+<div>
+<span class="eyebrow">Healthcare supply-chain technology · Ethiopia</span>
+<h1>Medicines, <em>reliably</em> sourced. Supply chains, ethically financed.</h1>
+<p class="lead">MEDWAY connects pharmacies, pharmaceutical suppliers and ethical financing providers on one digital platform, simplifying procurement, improving medicine availability and strengthening supplier liquidity.</p>
+<div class="cta"><a class="btn p" href="#partners">Partner With Us</a><a class="btn s" href="#how">See How It Works</a></div>
+</div>
+<div class="visual fl" aria-hidden="true">
+<svg viewBox="0 0 400 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 70h60M270 70h60M200 130v50M110 190l60-30M290 190l-60-30" stroke="#d9a84a" stroke-width="2" stroke-dasharray="5 6"/>
+<rect x="30" y="40" width="100" height="60" rx="10" stroke="#fff" stroke-width="2"/><path d="M80 58v24M68 70h24" stroke="#fff" stroke-width="3"/>
+<rect x="270" y="40" width="100" height="60" rx="10" stroke="#fff" stroke-width="2"/><rect x="293" y="58" width="22" height="24" stroke="#fff" stroke-width="2"/><path d="M325 58h14v24h-14" stroke="#fff" stroke-width="2"/>
+<circle cx="200" cy="120" r="34" fill="#b8892b" stroke="none"/><path d="M185 120h30M200 105v30" stroke="#14392b" stroke-width="4"/>
+<rect x="50" y="200" width="100" height="60" rx="10" stroke="#fff" stroke-width="2"/><path d="M70 240v-14m14 14v-24m14 24v-18m14 18v-30" stroke="#d9a84a" stroke-width="3"/>
+<rect x="250" y="200" width="100" height="60" rx="10" stroke="#fff" stroke-width="2"/><circle cx="300" cy="230" r="14" stroke="#d9a84a" stroke-width="2.5"/><path d="M300 223v14M294 230h12" stroke="#d9a84a" stroke-width="2"/>
+</svg></div></div></section>
+
+<section id="about"><div class="wrap rv">
+<span class="eyebrow">About MEDWAY</span><h2>Built to make essential medicines easier to source</h2>
+<div class="split"><div>
+<p class="lead">Many pharmacies struggle to find the medicines they need when they need them, while suppliers face delayed payments and limited visibility into demand. MEDWAY addresses both sides with shared digital infrastructure.</p>
+<p>We are a technology-enabled healthcare supply-chain platform. We are not an online pharmacy and not a general medicine marketplace: we strengthen the connections between the businesses that keep healthcare supplied.</p></div>
+<div>
+<div class="mv"><h3>Mission</h3><p>To simplify pharmaceutical procurement and strengthen supplier liquidity through digital technology and embedded, Shariah-aligned financing.</p></div>
+<div class="mv"><h3>Vision</h3><p>A healthcare supply chain in Ethiopia where medicines are consistently available, trading is transparent and ethical finance is within reach.</p></div>
+<div class="mv"><h3>The problem we solve</h3><p>Fragmented ordering, limited stock visibility, unpredictable demand and constrained working capital.</p></div>
+</div></div></div></section>
+
+<section class="alt" id="solutions"><div class="wrap rv">
+<span class="eyebrow">Our Solutions</span><h2>One platform across the procurement cycle</h2>
+<p class="lead">Four connected capabilities that reduce friction between pharmacies, suppliers and financiers.</p>
+<div class="grid g2">
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 6h15l-2 9H8L6 3H3"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></div><h3>Digital procurement</h3><p>Order from verified suppliers in one place, with clearer records, simpler reordering and fewer manual steps.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4"/></svg></div><h3>Real-time supplier inventory visibility</h3><p>See what is in stock before ordering, helping pharmacies plan and suppliers manage inventory with confidence.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg></div><h3>AI-powered demand forecasting</h3><p>Use purchasing patterns to anticipate demand, supporting better stock planning and fewer shortages.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 11h18M7 15h3"/></svg></div><h3>Embedded ethical financing</h3><p>Murabaha-based financing available inside the procurement flow, so pharmacies can buy and suppliers can be paid.</p></article>
+</div></div></section>
+
+<section id="how"><div class="wrap rv">
+<span class="eyebrow">How It Works</span><h2>Three parties, one connected flow</h2>
+<div class="roles">
+<div class="role"><b>Pharmacies</b><span>Browse stock, place orders, request financing.</span></div>
+<div class="role"><b>Suppliers</b><span>Publish inventory, fulfil orders, receive payment.</span></div>
+<div class="role"><b>Financing partners</b><span>Fund eligible purchases on Murabaha terms.</span></div></div>
+<div class="steps">
+<div class="step"><h3>Onboard</h3><p>Partners are registered and verified on the platform.</p></div>
+<div class="step"><h3>Discover</h3><p>Pharmacies view supplier inventory and demand insights.</p></div>
+<div class="step"><h3>Order &amp; finance</h3><p>An order is placed, with an optional Murabaha financing request.</p></div>
+<div class="step"><h3>Fulfil &amp; settle</h3><p>The supplier delivers and is paid, and repayment follows the agreed terms.</p></div></div>
+<p class="note"><strong>About Murabaha:</strong> a Shariah-compliant cost-plus sale in which the financier purchases goods and sells them on at a disclosed mark-up, with no interest charged. Specific terms are set with each financing partner.</p>
+</div></section>
+
+<section class="alt" id="partners"><div class="wrap rv">
+<span class="eyebrow">For Partners</span><h2>Join the platform</h2>
+<div class="grid g3">
+<article class="card partner"><h3>Pharmacies</h3><ul><li>One place to source from verified suppliers</li><li>Visibility into available stock</li><li>Access to ethical financing for purchases</li></ul><a class="btn p" href="#contact" data-role="Pharmacy">Join the Platform</a></article>
+<article class="card partner"><h3>Suppliers</h3><ul><li>Reach pharmacies through a digital channel</li><li>Share inventory and gain demand insight</li><li>Improve liquidity with faster settlement</li></ul><a class="btn p" href="#contact" data-role="Supplier">Join the Platform</a></article>
+<article class="card partner"><h3>Financial service providers</h3><ul><li>Fund procurement tied to real orders</li><li>Shariah-aligned Murabaha structures</li><li>Data-supported visibility into activity</li></ul><a class="btn p" href="#contact" data-role="Financial service provider">Partner With Us</a></article>
+</div></div></section>
+
+<section id="contact"><div class="wrap rv">
+<span class="eyebrow">Contact</span><h2>Let’s talk partnership</h2>
+<p class="lead">Tell us about your organisation and how you’d like to work with MEDWAY.</p>
+<div class="split" style="margin-top:2rem"><form id="f" novalidate>
+<div><label for="n">Full name</label><input id="n" name="name" autocomplete="name" required></div>
+<div><label for="o">Organisation</label><input id="o" name="org" autocomplete="organization"></div>
+<div><label for="e">Email</label><input id="e" type="email" name="email" autocomplete="email" required></div>
+<div><label for="r">I am a</label><select id="r"><option>Pharmacy</option><option>Supplier</option><option>Financial service provider</option><option>Other / general inquiry</option></select></div>
+<div><label for="m">Message</label><textarea id="m" required></textarea></div>
+<button class="btn p" type="submit">Contact Us</button>
+<div id="ok" role="status" tabindex="-1">Thank you. Your inquiry has been captured in this preview and will be followed up by the MEDWAY team.</div>
+</form>
+<div class="cband" style="margin:0"><h2>Partnership inquiries</h2><p>Pharmacies, suppliers and financing providers are all welcome. Share a few details and we’ll respond to discuss next steps.</p><p style="margin:0;font-size:.9rem">Addis Ababa, Ethiopia</p></div></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><a class="logo" href="#home"><i></i>MEDWAY</a><span>Digital healthcare supply chain, ethically financed.</span><span>© 2026 MEDWAY</span></div></footer>
+
+<script>
+(function(){
+var b=document.querySelector('.menu'),l=document.getElementById('links');
+b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded',false)}});
+document.querySelectorAll('[data-role]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('r').value=a.dataset.role})});
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12}):null;
+document.querySelectorAll('.rv').forEach(function(e){io?io.observe(e):e.classList.add('in')});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+var ok=true;['n','e','m'].forEach(function(i){var el=document.getElementById(i);var bad=!el.value.trim()||(i==='e'&&!/^\S+@\S+\.\S+$/.test(el.value));el.setAttribute('aria-invalid',bad);if(bad)ok=false});
+if(!ok)return;var s=document.getElementById('ok');s.style.display='block';s.focus();this.reset()});
+})();
+</script>
+</body>
+</html>
